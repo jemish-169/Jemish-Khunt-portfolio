@@ -1,11 +1,11 @@
 
-import { Code, Database, Globe, Smartphone, Rocket } from 'lucide-react';
+import { Code, Database, Smartphone, Rocket } from 'lucide-react';
 
 const About = () => {
   const skills = [
     { 
       category: 'Mobile Development', 
-      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'CMP', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Material Design']
+      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'Compose Multiplatform', 'On-device ML (ONNX Runtime)', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Material Design']
     },
     { 
       category: 'Backend & Data Systems', 
@@ -48,27 +48,27 @@ const About = () => {
     {
       name: "Apps on Play Store",
       url: "https://play.google.com/store/apps/dev?id=7687986750641760892",
-      icon: <Globe className="w-5 h-5" />
+      icon: "/icons/googleplay.svg"
     },
     {
       name: "LeetCode",
       url: "https://leetcode.com/jemish_169/",
-      icon: <Code className="w-5 h-5" />
+      icon: "/icons/leetcode.svg"
     },
     {
       name: "GeeksForGeeks",
       url: "https://geeksforgeeks.org/user/jemish_169/",
-      icon: <Code className="w-5 h-5" />
+      icon: "/icons/geeksforgeeks.svg"
     },
     {
       name: "CodeChef",
       url: "https://www.codechef.com/users/jemish_1692",
-      icon: <Code className="w-5 h-5" />
+      icon: "/icons/codechef.svg"
     },
     {
       name: "Codeforces",
       url: "https://codeforces.com/profile/jemish_169",
-      icon: <Code className="w-5 h-5" />
+      icon: "/icons/codeforces.svg"
     }
   ];
 
@@ -140,9 +140,7 @@ const About = () => {
                 className="flex items-center px-4 py-3 bg-android-green/5 hover:bg-android-green/15 rounded-lg transition-all duration-300 group"
               >
                 <div className="w-10 h-10 rounded-full bg-android-green/10 flex items-center justify-center mr-3 group-hover:bg-android-green/20 transition-colors">
-                  <span className="text-android-green">
-                    {profile.icon}
-                  </span>
+                  <img src={profile.icon} alt="" className="w-5 h-5 object-contain" />
                 </div>
                 <span className="font-medium">{profile.name}</span>
               </a>

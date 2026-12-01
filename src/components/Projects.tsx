@@ -28,7 +28,7 @@ const Projects = () => {
                 <img 
                   src={project.image} 
                   alt={project.title} 
-                  className="h-16 w-auto object-contain"
+                  className="h-16 w-16 rounded-lg object-contain"
                 />
               </div>
               
@@ -72,13 +72,14 @@ const Projects = () => {
                         <Github className="w-5 h-5" />
                       </a>
                     )}
-                    {project.links.playstore && (
+                    {(project.links.demo || project.links.playstore) && (
                       <a
-                        href={project.links.playstore}
+                        href={project.links.demo || project.links.playstore}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-gray-700 hover:text-android-green transition-colors"
-                        aria-label="Play Store"
+                        aria-label={project.links.demo ? "View Web App" : "Play Store"}
+                        title={project.links.demo ? "View Web App" : undefined}
                       >
                         <ExternalLink className="w-5 h-5" />
                       </a>
@@ -147,15 +148,15 @@ const Projects = () => {
                       View Code
                     </a>
                   )}
-                  {currentProject.links.playstore && (
+                  {(currentProject.links.demo || currentProject.links.playstore) && (
                     <a
-                      href={currentProject.links.playstore}
+                      href={currentProject.links.demo || currentProject.links.playstore}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center bg-android-green text-white px-4 py-2 rounded-lg hover:bg-android-green/90 transition-colors"
                     >
                       <ExternalLink className="w-5 h-5 mr-2" />
-                      View on Play Store
+                      {currentProject.links.demo ? "View Web App" : "View on Play Store"}
                     </a>
                   )}
                 </div>

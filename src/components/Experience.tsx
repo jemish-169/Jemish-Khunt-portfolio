@@ -12,7 +12,7 @@ interface ExperienceItem {
 const Experience = () => {
   const experiences: ExperienceItem[] = [
     {
-      title: "Android Engineer",
+      title: "Software Engineer I",
       company: "Genuin LLP",
       period: "April 2026–Present",
       skills: ["Android SDK Development", "Kotlin", "Jetpack Compose", "ExoPlayer", "Coroutines", "Kotlin Flow", "MVI"],

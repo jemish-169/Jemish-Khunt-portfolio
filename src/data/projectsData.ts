@@ -13,6 +13,29 @@ export interface Project {
 
 export const featuredProjects: Project[] = [
   {
+    title: "Polishly: Nail Polish Try On",
+    description: [
+      "Built a nail polish try-on app that lets users preview shades on a photo of their own hand. Nail detection and recoloring run on the device, keeping photos private.",
+      "Built the Android and iOS app with Kotlin Multiplatform and a shared Compose UI for before-and-after comparisons, custom color mixing, and saving and sharing looks.",
+      "Used Supabase to update the searchable shade catalog and deliver the nail detection model on first use, keeping the initial install smaller."
+    ],
+    techStack: ["Kotlin Multiplatform", "Compose Multiplatform", "On-device ML", "Supabase"],
+    image: "polishly_icon.png",
+    links: { playstore: "https://play.google.com/store/apps/details?id=ai.nailart.app", github: "https://github.com/jemish-169/Polishly" }
+  },
+  {
+    title: "Elite.Paper: Question Paper Builder",
+    description: [
+      "Built a web app that guides teachers from selecting a board, grade, subject, and template to drafting a print-ready exam.",
+      "Designed reusable blueprints with configurable sections, marks, and question types. Teachers can reorder sections, replace questions, and add optional ‘OR’ alternatives.",
+      "Connected the editor to a Supabase-backed question bank that filters by each slot’s marks and question type. Teachers can author custom questions in Tiptap and save them for reuse.",
+      "Built an A4 preview and PDF export flow for individual papers, multiple variants, and answer keys. Variants shuffle objective questions and multiple-choice options while preserving the descriptive sections."
+    ],
+    techStack: ["React", "TypeScript", "TanStack Start", "Supabase"],
+    image: "elite-paper_icon.svg",
+    links: { demo: "https://elite-paper.vercel.app/", github: "https://github.com/jemish-169/Elite.paper" }
+  },
+  {
     title: "Stocky - Inventory management POS",
     description: [
       "Developed a inventory management app using Kotlin, Jetpack Compose, and Supabase. Included modules like inventory tracking, sales with PDF invoices, transactions, and analytics.",
@@ -68,7 +91,7 @@ export const featuredProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Trello-Project-Management-App" }
   },
   {
-    title: "HelpDesk : An It ticketing PowerApp",
+    title: "HelpDesk : Ticketing PowerApp",
     description: [
       "Built an application using Power Platform that enables users to create and manage tickets. Used SharePoint to store data.",
       "Implemented features, allowing users to edit and delete tickets and admins to edit, delete, assign and change ticket status.",
@@ -76,7 +99,7 @@ export const featuredProjects: Project[] = [
     ],
     techStack: ["Power Platform", "SharePoint", "Canvas app", "Power automate", "Connectors"],
     image: "helpdesk_icon.png",
-    links: { demo: "https://www.github.com/jemish-169/HelpDesk/" }
+    links: { github: "https://www.github.com/jemish-169/HelpDesk/" }
   },
   {
     title: "BuzzTalk : A professional social media app",
@@ -98,7 +121,7 @@ export const featuredProjects: Project[] = [
     ],
     techStack: ["Android", "Kotlin", "XML", "JSON Animation", "DS photo SDK"],
     image: "brighter_icon.png",
-    links: { playstore: "https://play.google.com/store/apps/details?id=com.tanxe.brighter", github: "https://github.com/jemish-169/Brighter" }
+    links: { github: "https://github.com/jemish-169/Brighter" }
   },
 ];
 
@@ -145,7 +168,7 @@ export const minorProjects: Project[] = [
     ],
     techStack: ["Android", "Kotlin", "XML", "Retrofit", "JSON Animation"],
     image: "/placeholder.svg",
-    links: { github: "https://github.com/jemish-169/Mausam", playstore: "https://play.google.com/store/apps/details?id=com.client.mausam" }
+    links: { github: "https://github.com/jemish-169/Mausam" }
   },
   {
     title: "ChatAI",
