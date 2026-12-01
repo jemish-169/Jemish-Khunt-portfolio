@@ -12,9 +12,21 @@ interface ExperienceItem {
 const Experience = () => {
   const experiences: ExperienceItem[] = [
     {
+      title: "Android Engineer",
+      company: "Genuin LLP",
+      period: "April 2026–Present",
+      skills: ["Android SDK Development", "Kotlin", "Jetpack Compose", "ExoPlayer", "Coroutines", "Kotlin Flow", "MVI"],
+      responsibilities: [
+        "Developed video playback for the Genuin Android SDK. Coordinated which feed could play based on its visibility and reused ExoPlayer instances so users could move between feeds without hearing two videos at once.",
+        "Improved the transition from a feed card to fullscreen and back. Preserved the playback position across both views and kept the last video frame visible while the destination player initialized.",
+        "Built Community, Group, and Profile experiences in Jetpack Compose. Implemented member search and invitations, join requests, and admin moderation, with shared components for flows such as inviting members and reporting users.",
+        "Built the image-cropping flow for community avatars and banners. Decoded large photos at a smaller size to limit memory use and ran cropping and file writes in the background to keep the interface responsive."
+      ]
+    },
+    {
       title: "Software Engineer L2",
       company: "Crest Infosystems PVT. LTD",
-      period: "June-2024 to present",
+      period: "June-2024 to Apr-2026",
       skills: ["Android Development", "Kotlin", "Java", "XML", "Compose Multiplatform", "Room database", "WorkManager", "SOAP", "Retrofit", "GraphQL", "Pagination", "POS systems", "Barcode scanner"],
       responsibilities: [
         "Built a cross-platform project management app using Compose Multiplatform, with a custom Canvas-based signature capture library for task authorization.",

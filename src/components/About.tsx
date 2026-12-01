@@ -5,7 +5,7 @@ const About = () => {
   const skills = [
     { 
       category: 'Mobile Development', 
-      items: ['Android', 'Kotlin', 'Jetpack Compose', 'Java', 'XML', 'Coroutines', 'CMP', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Material Design', ] 
+      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'CMP', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Material Design']
     },
     { 
       category: 'Backend & Data Systems', 
