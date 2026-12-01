@@ -17,7 +17,7 @@ const Hero = () => {
             {profileData.title}
           </h2>
           <p className="animate-on-scroll text-lg md:text-xl text-gray-600 max-w-2xl mx-auto md:mx-0 mb-8">
-            Building innovative Android applications with modern technologies like Kotlin, Jetpack Compose, and Clean Architecture.
+            I build Android apps and SDK features with Kotlin and Jetpack Compose, including video playback and social experiences.
           </p>
           
           <div className="animate-on-scroll flex flex-wrap gap-3 justify-center md:justify-start">

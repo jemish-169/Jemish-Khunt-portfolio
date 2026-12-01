@@ -5,7 +5,7 @@ const About = () => {
   const skills = [
     { 
       category: 'Mobile Development', 
-      items: ['Android', 'Kotlin', 'Jetpack Compose', 'Java', 'XML', 'Coroutines', 'CMP', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Material Design', ] 
+      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'CMP', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Material Design']
     },
     { 
       category: 'Backend & Data Systems', 
@@ -24,8 +24,8 @@ const About = () => {
   const WhatIDo = [
     {
       icon: <Smartphone className="w-10 h-10 text-android-green" />,
-      title: 'Android Development',
-      description: 'Building native Android applications using Kotlin, Jetpack Compose, and modern architectural patterns.'
+      title: 'Android SDK Development',
+      description: 'Building video playback with ExoPlayer and reusable social features with Jetpack Compose for the Genuin Android SDK.'
     },
     {
       icon: <Code className="w-10 h-10 text-android-green" />,
@@ -89,7 +89,7 @@ const About = () => {
               I've continuously expanded my skill set by reading tech blogs, watching tutorials, and most importantly, implementing what I learn through hands-on projects. With a strong foundation in data structures and algorithms, I have experience building and deploying applications that solve real-world problems.
             </p>
             <p className="text-lg font-medium">
-              Currently, I'm focusing on expanding my knowledge in backend development with Golang, strengthening my DSA skills daily, and building scalable tech solutions from the ground up.
+              I currently work at Genuin LLP on its Android SDK. My work includes video playback across feeds and fullscreen views, as well as Community, Group, and Profile features.
             </p>
           </div>
           
