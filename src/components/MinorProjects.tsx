@@ -42,13 +42,13 @@ const MinorProjects = () => {
                         <Github className="w-5 h-5" />
                       </a>
                     )}
-                    {project.links.playstore && (
+                    {(project.links.demo || project.links.playstore) && (
                       <a
-                        href={project.links.playstore}
+                        href={project.links.demo || project.links.playstore}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-gray-600 hover:text-android-green transition-colors"
-                        aria-label="Play Store"
+                        aria-label={project.links.demo ? "Live demo" : "Play Store"}
                       >
                         <ExternalLink className="w-5 h-5" />
                       </a>
@@ -144,15 +144,15 @@ const MinorProjects = () => {
                       View Project
                     </a>
                   )}
-                  {currentProject.links.playstore && (
+                  {(currentProject.links.demo || currentProject.links.playstore) && (
                     <a
-                      href={currentProject.links.playstore}
+                      href={currentProject.links.demo || currentProject.links.playstore}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center bg-android-green text-white px-4 py-2 rounded-lg hover:bg-android-green/90 transition-colors"
                     >
                       <ExternalLink className="w-5 h-5 mr-2" />
-                      View on Play Store
+                      {currentProject.links.demo ? "View web app" : "View on Play Store"}
                     </a>
                   )}
                 </div>
