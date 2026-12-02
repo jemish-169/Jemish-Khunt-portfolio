@@ -36,6 +36,17 @@ export const featuredProjects: Project[] = [
     links: { demo: "https://elite-paper.vercel.app/", github: "https://github.com/jemish-169/Elite.paper" }
   },
   {
+    title: "Agri Price: Daily Crop Prices Gujarat",
+    description: [
+      "Created Agri-Price app using Kotlin and Jetpack Compose to show daily crop prices, allowing users to view trend graphs (min/max price vs days) of selected crops in selected markets.",
+      "Used Supabase for clean data storage and wrote Python scripts to fetch daily public data, automatically removing unused crops and records older than 100 days.",
+      "Implemented notifications for updated markets. Managed dynamic themes, Data refresh rules, and Room DB for a seamless offline-first architecture."
+    ],
+    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Room", "Koin", "Notification", "Navigation3", "Offline-first", "Material UI"],
+    image: "/placeholder.svg",
+    links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.agriprice", github: "https://github.com/jemish-169/Agri-Price" }
+  },
+  {
     title: "Stocky - Inventory management POS",
     description: [
       "Developed a inventory management app using Kotlin, Jetpack Compose, and Supabase. Included modules like inventory tracking, sales with PDF invoices, transactions, and analytics.",
@@ -47,7 +58,7 @@ export const featuredProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Stocky-Inventory-Management-POS/" }
   },
   {
-    title: "Pro Scanner - PDF Creator",
+    title: "PDF Scanner",
     description: [
       "Developed a robust document scanning app using Android Jetpack Compose for an intuitive, modern UI, implemented MVVM architecture for clean, maintainable code and seamless state management.",
       "Integrated ML Kit for advanced features such as automatic document detection and smart cropping, improving accuracy and efficiency in document scanning.",
@@ -89,43 +100,21 @@ export const featuredProjects: Project[] = [
     techStack: ["Android", "Kotlin", "XML", "Firebase", "Modular Architecture", "Coroutines", "Material Design"],
     image: "trello_icon.png",
     links: { github: "https://github.com/jemish-169/Trello-Project-Management-App" }
-  },
-  {
-    title: "HelpDesk : Ticketing PowerApp",
-    description: [
-      "Built an application using Power Platform that enables users to create and manage tickets. Used SharePoint to store data.",
-      "Implemented features, allowing users to edit and delete tickets and admins to edit, delete, assign and change ticket status.",
-      "Developed automated email notifications flow to notify users and admin whenever a ticket is created or updated."
-    ],
-    techStack: ["Power Platform", "SharePoint", "Canvas app", "Power automate", "Connectors"],
-    image: "helpdesk_icon.png",
-    links: { github: "https://www.github.com/jemish-169/HelpDesk/" }
-  },
-  {
-    title: "BuzzTalk : A professional social media app",
-    description: [
-      "A Social Media app where users can post, comment, like, connect, follow, chat and tag each other in post (using LinkedIn SpyGlass Library).",
-      "Followed MVVM Architecture through the application with Dagger Hilt for Dependency Injection.",
-      "Implemented Real time Chat Functionality using Socket.io. Implemented REST APIs in Android using Retrofit."
-    ],
-    techStack: ["Android", "Kotlin", "XML", "MVVM", "Retrofit", "Dagger Hilt"],
-    image: "buzztalk_icon.png",
-    links: { github: "https://github.com/jemish-169/BuzzTalk/" }
-  },
-  {
-    title: "Brighter : A photo editing app",
-    description: [
-      "A photo editing app that allows users to edit photos using filters, frames, brightness and other 12+ tools.",
-      "Implemented with animations with Lottie and JSON.",
-      "Maintained clean architecture, Professional UI design. App saves the edited photo in local storage."
-    ],
-    techStack: ["Android", "Kotlin", "XML", "JSON Animation", "DS photo SDK"],
-    image: "brighter_icon.png",
-    links: { github: "https://github.com/jemish-169/Brighter" }
-  },
+  }
 ];
 
 export const minorProjects: Project[] = [
+  {
+    title: "Android-Launcher: Android Starter Project Generator",
+    description: [
+      "Built a web-based tool to generate Android starter projects with custom setup like Compose/XML, DI, Networking, Room, themes, and more. Users can pick tools and download ready-to-run ZIP files.",
+      "Frontend is made using AI-powered builder and hosted on Netlify. Simple and clean form lets users configure their project easily.",
+      "Backend is written in Python using Jinja2 templates to create Android project files. Deployed using Docker on AWS Lambda via ECR for fast and scalable performance."
+    ],
+    techStack: ["Web App", "Python", "Jinja2", "Docker", "AWS Lambda", "Netlify"],
+    image: "/placeholder.svg",
+    links: { demo: "https://android-launcher.netlify.app/", github: "https://github.com/jemish-169/Android-Launcher" }
+  },
   {
     title: "Fitness91",
     description: [
@@ -136,17 +125,6 @@ export const minorProjects: Project[] = [
     techStack: ["Android", "Kotlin", "Supabase", "Jetpack compose", "Coroutines", "Hilt", "MVVM", "Clean Architecture", "Animations", "Material UI"],
     image: "/placeholder.svg",
     links: { github: "https://github.com/jemish-169/Fitness91-App/" }
-  },
-  {
-    title: "CricketScore",
-    description: [
-      "Built a real-time cricket score tracking app using Kotlin, Firebase, and Single Activity Architecture with modular fragments for smooth navigation.",
-      "Implemented automatic run calculation, strike switching, and bowler management to streamline match progression and user input.",
-      "Enabled live match updates and match state sharing across devices via Firebase, with polished UI/UX through fragment animations and Nav Graph."
-    ],
-    techStack: ["Android", "Kotlin", "XML", "Firebase Realtime", "NavGraph", "Material UI"],
-    image: "/placeholder.svg",
-    links: { github: "https://github.com/jemish-169/cricketscore" }
   },
   {
     title: "Travenor: Destination booking app",
@@ -160,6 +138,28 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Travenor-Destination-booking-app" }
   },
   {
+    title: "CricketScore",
+    description: [
+      "Built a real-time cricket score tracking app using Kotlin, Firebase, and Single Activity Architecture with modular fragments for smooth navigation.",
+      "Implemented automatic run calculation, strike switching, and bowler management to streamline match progression and user input.",
+      "Enabled live match updates and match state sharing across devices via Firebase, with polished UI/UX through fragment animations and Nav Graph."
+    ],
+    techStack: ["Android", "Kotlin", "XML", "Firebase Realtime", "NavGraph", "Material UI"],
+    image: "/placeholder.svg",
+    links: { github: "https://github.com/jemish-169/cricketscore" }
+  },
+  {
+    title: "HelpDesk : Ticketing PowerApp",
+    description: [
+      "Built an application using Power Platform that enables users to create and manage tickets. Used SharePoint to store data.",
+      "Implemented features, allowing users to edit and delete tickets and admins to edit, delete, assign and change ticket status.",
+      "Developed automated email notifications flow to notify users and admin whenever a ticket is created or updated."
+    ],
+    techStack: ["Power Platform", "SharePoint", "Canvas app", "Power automate", "Connectors"],
+    image: "helpdesk_icon.png",
+    links: { github: "https://www.github.com/jemish-169/HelpDesk/" }
+  },
+  {
     title: "Mausam : A Weather & Forecast app",
     description: [
       "Developed a weather app, which allows users to view current weather conditions, forecasts and astronomy data for any city.",
@@ -171,6 +171,17 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Mausam" }
   },
   {
+    title: "BuzzTalk : A professional social media app",
+    description: [
+      "A Social Media app where users can post, comment, like, connect, follow, chat and tag each other in post (using LinkedIn SpyGlass Library).",
+      "Followed MVVM Architecture through the application with Dagger Hilt for Dependency Injection.",
+      "Implemented Real time Chat Functionality using Socket.io. Implemented REST APIs in Android using Retrofit."
+    ],
+    techStack: ["Android", "Kotlin", "XML", "MVVM", "Retrofit", "Dagger Hilt"],
+    image: "buzztalk_icon.png",
+    links: { github: "https://github.com/jemish-169/BuzzTalk/" }
+  },
+  {
     title: "ChatAI",
     description: [
       "A secure webview based chat-bot to interact with Gemini AI by Google.",
@@ -179,5 +190,16 @@ export const minorProjects: Project[] = [
     techStack: ["Android", "Kotlin", "XML", "WebView"],
     image: "/placeholder.svg",
     links: { github: "https://github.com/jemish-169/Chat-AI" }
+  },
+  {
+    title: "Brighter : A photo editing app",
+    description: [
+      "A photo editing app that allows users to edit photos using filters, frames, brightness and other 12+ tools.",
+      "Implemented with animations with Lottie and JSON.",
+      "Maintained clean architecture, Professional UI design. App saves the edited photo in local storage."
+    ],
+    techStack: ["Android", "Kotlin", "XML", "JSON Animation", "DS photo SDK"],
+    image: "brighter_icon.png",
+    links: { github: "https://github.com/jemish-169/Brighter" }
   }
 ];
