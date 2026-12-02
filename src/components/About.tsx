@@ -5,19 +5,19 @@ const About = () => {
   const skills = [
     { 
       category: 'Mobile Development', 
-      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'Compose Multiplatform', 'On-device ML (ONNX Runtime)', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Material Design']
+      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'Compose Multiplatform', 'On-device ML (ONNX Runtime)', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Offline-first development', 'Material Design']
     },
     { 
       category: 'Backend & Data Systems', 
-      items: ['SQLite and storages', 'RPCs', 'Firebase', 'Supabase', 'Networking', 'REST & GraphQL APIs' ] 
+      items: ['SQLite', 'Room', 'RPCs', 'Firebase', 'Supabase', 'Networking', 'REST & GraphQL APIs' ] 
     },
     { 
       category: 'Tools & Deployment', 
-      items: ['Git and VCSs', 'Postman', 'Play console', 'Memory profiling', 'Benchmarks', 'Debugging tools'] 
+      items: ['Git', 'CI/CD', 'Firebase Crashlytics', 'WorkManager', 'Postman', 'Google Play Console', 'Memory profiling', 'Benchmarks', 'Debugging tools'] 
     },
     { 
       category: 'Other', 
-      items: ['C/C++', 'DS & Algo.', 'Sys. Design (basics)', 'GoLang (Learning)', 'AWS', 'MS Power Platform'] 
+      items: ['C/C++', 'Data Structures & Algorithms', 'System Design', 'Go (learning)', 'AWS', 'MS Power Platform'] 
     },
   ];
 
@@ -40,7 +40,7 @@ const About = () => {
     {
       icon: <Rocket className="w-10 h-10 text-android-green" />,
       title: 'Building Solutions',
-      description: 'Creating tech projects from scratch that can solve real-world problems at scale.'
+      description: 'Building and publishing independent apps with Kotlin Multiplatform.'
     }
   ];
 
@@ -82,15 +82,7 @@ const About = () => {
           <div className="w-24 h-1 bg-android-green mx-auto mb-10 rounded-full"></div>
           
           <div className="animate-on-scroll mb-12 text-gray-700">
-            <p className="mb-4 text-lg">
-              I am a passionate software developer who thrives on challenges, embraces learning from mistakes, and adapts quickly. My journey began with Android development fundamentals (Kotlin and XML) during my second year of Computer Engineering.
-            </p>
-            <p className="mb-4 text-lg">
-              I've continuously expanded my skill set by reading tech blogs, watching tutorials, and most importantly, implementing what I learn through hands-on projects. With a strong foundation in data structures and algorithms, I have experience building and deploying applications that solve real-world problems.
-            </p>
-            <p className="text-lg font-medium">
-              Currently, I'm focusing on expanding my knowledge in backend development with Golang, strengthening my DSA skills daily, and building scalable tech solutions from the ground up.
-            </p>
+            <p className="text-lg">I work on Android SDK features, including video playback and community tools. My independent projects explore shared Android and iOS interfaces and on-device machine learning.</p>
           </div>
           
           <h3 className="text-2xl font-bold mb-8 text-center">What I'm Doing Right Now</h3>
