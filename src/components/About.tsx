@@ -1,26 +1,9 @@
 
 import { Code, Database, Smartphone, Rocket } from 'lucide-react';
 
-const About = () => {
-  const skills = [
-    { 
-      category: 'Mobile Development', 
-      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'Compose Multiplatform', 'On-device ML (ONNX Runtime)', 'MVVM & MVI', 'Data Binding & View Binding', 'Clean Architecture', 'Offline-first development', 'Material Design']
-    },
-    { 
-      category: 'Backend & Data Systems', 
-      items: ['SQLite', 'Room', 'RPCs', 'Firebase', 'Supabase', 'Networking', 'REST & GraphQL APIs' ] 
-    },
-    { 
-      category: 'Tools & Deployment', 
-      items: ['Git', 'CI/CD', 'Firebase Crashlytics', 'WorkManager', 'Postman', 'Google Play Console', 'Memory profiling', 'Benchmarks', 'Debugging tools'] 
-    },
-    { 
-      category: 'Other', 
-      items: ['C/C++', 'Data Structures & Algorithms', 'System Design', 'Go (Learning)', 'AWS', 'Microsoft Power Platform']
-    },
-  ];
+import { skills } from '@/data/skillsData';
 
+const About = () => {
   const WhatIDo = [
     {
       icon: <Smartphone className="w-10 h-10 text-android-green" />,

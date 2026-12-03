@@ -16,10 +16,10 @@ export const featuredProjects: Project[] = [
   {
     title: "Polishly – Virtual nail polish try-on",
     description: [
-      "Preview nail polish shades on a photo with on-device nail detection.",
-      "Built a shared Compose UI for Android and iOS and used Supabase to deliver the model and shade catalog."
+      "Preview nail polish shades on a hand photo while preserving its lighting and shine.",
+      "Compare, mix, and save shades in a shared Android and iOS app. Nail detection runs on the device."
     ],
-    techStack: ["Kotlin Multiplatform", "Compose Multiplatform", "On-device ML", "Supabase"],
+    techStack: ["Kotlin Multiplatform", "Compose Multiplatform", "On-device ML (ONNX Runtime)", "Supabase"],
     image: "polishly_icon.png",
     links: { playstore: "https://play.google.com/store/apps/details?id=ai.nailart.app", github: "https://github.com/jemish-169/Polishly" }
   },
@@ -36,40 +36,40 @@ export const featuredProjects: Project[] = [
   {
     title: "PDF Scanner – Document capture",
     description: [
-      "Built a document scanner with automatic detection and cropping using ML Kit.",
-      "Added document categories and PDF viewing."
+      "Scan documents with automatic edge detection and cropping.",
+      "Organize scans into categories and open them in the built-in PDF viewer."
     ],
-    techStack: ["Android", "Kotlin", "Jetpack Compose", "Coroutines", "MVVM", "ML Kit", "Material UI", "File Management"],
+    techStack: ["Android", "Kotlin", "Jetpack Compose", "Coroutines", "MVVM", "ML Kit", "Material Design", "File Management"],
     image: "pro-scanner_icon.png",
     links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.scanner", playstoreLabel: "View EliteScan on Google Play", github: "https://github.com/jemish-169/PDF-Scanner" }
   },
   {
     title: "Agri Price – Daily market yard prices",
     description: [
-      "Built an Android app for daily crop prices and market trends in Gujarat.",
-      "Fetched public price data with Python, stored it in Supabase, and cached it locally with Room."
+      "Check daily crop prices and compare market trends across Gujarat.",
+      "Browse recent prices offline and get market update notifications."
     ],
-    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Room", "Koin", "Notification", "Navigation 3", "Offline-first", "Material UI"],
+    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Python", "Room", "Koin", "Notifications", "Navigation 3", "Offline-first", "Material Design"],
     image: "/agri-price-icon.png",
     links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.agriprice", github: "https://github.com/jemish-169/Agri-Price" }
   },
   {
     title: "Bhagavad Gita – Hindi and English verses",
     description: [
-      "Built an Android app for reading, listening to, bookmarking, and sharing verses.",
-      "Used Jetpack Compose and Navigation 3 for the UI, Room for offline access, and Supabase for data."
+      "Read and listen to verses with translations, commentary, and chapter summaries.",
+      "Save bookmarks, share verse cards, and revisit cached content offline."
     ],
-    techStack: ["Android", "Kotlin", "Jetpack Compose", "MVVM", "Navigation 3", "Room", "Supabase", "MediaPlayer"],
+    techStack: ["Android", "Kotlin", "Jetpack Compose", "MVVM", "Ktor", "Notifications", "Navigation 3", "Room", "MediaPlayer", "Supabase"],
     image: "gita_icon.png",
     links: { playstore: "https://play.google.com/store/apps/details?id=com.practice.gita", github: "https://github.com/jemish-169/Bhagavad-Gita" }
   },
   {
     title: "2048 – Number puzzle",
     description: [
-      "Built an offline 2048 game with undo, a tool to remove tiles, and selectable themes.",
-      "Saved progress locally with SharedPreferences."
+      "Play 2048 offline with undo, a hammer to remove tiles, and selectable themes.",
+      "Resume a saved game where you left off."
     ],
-    techStack: ["Android", "Kotlin", "XML", "MVP", "Navigation Library", "Material UI", "SharedPreferences"],
+    techStack: ["Android", "Kotlin", "XML", "MVP", "Navigation Component", "Material Design", "SharedPreferences"],
     image: "2048_icon.png",
     links: { playstore: "https://play.google.com/store/apps/details?id=com.app.slidesum", github: "https://github.com/jemish-169/2048" }
   }
@@ -92,9 +92,9 @@ export const minorProjects: Project[] = [
       "Built an Android app for tracking workouts, facial exercises, and meal plans.",
       "Added progress dashboards and used Supabase for authentication and progress tracking."
     ],
-    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Coroutines", "Hilt", "MVVM", "Clean Architecture", "Animations", "Material UI"],
+    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Coroutines", "Hilt", "MVVM", "Clean Architecture", "Animations", "Material Design"],
     image: "/placeholder.svg",
-    links: { github: "https://github.com/jemish-169/Fitness91-App/" }
+    links: { github: "https://github.com/jemish-169/Fitness91" }
   },
   {
     title: "Stocky – Inventory and POS",
@@ -102,19 +102,19 @@ export const minorProjects: Project[] = [
       "Built an inventory and sales app with PDF invoices and analytics.",
       "Used Supabase RPCs to handle concurrent transactions."
     ],
-    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Coroutines", "Hilt", "MVVM", "Clean Architecture", "Animations", "Material UI"],
+    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Coroutines", "Hilt", "MVVM", "Clean Architecture", "Animations", "Material Design"],
     image: "stocky_icon.png",
-    links: { github: "https://github.com/jemish-169/Stocky-Inventory-Management-POS/" }
+    links: { github: "https://github.com/jemish-169/Stocky" }
   },
   {
     title: "Travenor – Travel booking prototype",
     description: [
-      "Built a travel-booking interface with Jetpack Compose.",
-      "Added onboarding, destination search, and animated navigation."
+      "Explore a travel-booking prototype with onboarding and destination search.",
+      "Move between screens with animated transitions and dynamic themes."
     ],
-    techStack: ["Android", "Kotlin", "Jetpack Compose", "Coroutines", "Animations", "Material UI"],
+    techStack: ["Android", "Kotlin", "Jetpack Compose", "Coroutines", "Animations", "Material Design"],
     image: "/placeholder.svg",
-    links: { github: "https://github.com/jemish-169/Travenor-Destination-booking-app" }
+    links: { github: "https://github.com/jemish-169/Travenor" }
   },
   {
     title: "CricketScore – Live cricket scoring",
@@ -122,19 +122,19 @@ export const minorProjects: Project[] = [
       "Built a live cricket score tracker with automatic run totals, strike changes, and bowler management.",
       "Used Firebase to share match state across devices."
     ],
-    techStack: ["Android", "Kotlin", "XML", "Firebase Realtime", "NavGraph", "Material UI"],
+    techStack: ["Android", "Kotlin", "XML", "Firebase Realtime Database", "Navigation Component", "Material Design"],
     image: "/placeholder.svg",
-    links: { github: "https://github.com/jemish-169/cricketscore" }
+    links: { github: "https://github.com/jemish-169/CricketScore" }
   },
   {
     title: "Trello – Collaborative project boards",
     description: [
-      "Built a Trello-style app with real-time collaboration using Firebase.",
+      "Collaborate on shared project boards in real time.",
       "Added boards, lists, cards, and role-based permissions."
     ],
-    techStack: ["Android", "Kotlin", "XML", "Firebase", "Modular Architecture", "Coroutines", "Material Design"],
+    techStack: ["Android", "Kotlin", "XML", "Firebase", "Cloud Firestore", "Modular Architecture", "Coroutines", "Material Design"],
     image: "trello_icon.png",
-    links: { github: "https://github.com/jemish-169/Trello-Project-Management-App" }
+    links: { github: "https://github.com/jemish-169/Trello" }
   },
   {
     title: "HelpDesk – Support ticketing",
@@ -142,35 +142,35 @@ export const minorProjects: Project[] = [
       "Built a Power Apps tool for creating, assigning, and updating support tickets.",
       "Used SharePoint for storage and Power Automate for email notifications."
     ],
-    techStack: ["Power Platform", "SharePoint", "Canvas app", "Power Automate", "Connectors"],
+    techStack: ["Microsoft Power Platform", "SharePoint", "Canvas App", "Power Automate", "Connectors"],
     image: "helpdesk_icon.png",
     links: { github: "https://github.com/jemish-169/HelpDesk" }
   },
   {
     title: "Mausam – Local weather forecasts",
     description: [
-      "Built a weather app for current conditions, hourly forecasts, and astronomy data.",
-      "Integrated WeatherAPI with Retrofit."
+      "Look up current conditions, hourly forecasts, and astronomy data by location.",
+      "See animated visuals for local weather conditions."
     ],
-    techStack: ["Android", "Kotlin", "XML", "Retrofit", "JSON Animation"],
+    techStack: ["Android", "Kotlin", "XML", "Retrofit", "Lottie"],
     image: "/placeholder.svg",
     links: { github: "https://github.com/jemish-169/Mausam" }
   },
   {
     title: "BuzzTalk – Social feeds and chat",
     description: [
-      "Built a social app with posts, comments, tagging, and real-time chat.",
-      "Used Socket.IO for chat and Retrofit for REST API calls."
+      "Post to a social feed, comment, and tag other users.",
+      "Chat with other users in real time."
     ],
-    techStack: ["Android", "Kotlin", "XML", "MVVM", "Retrofit", "Dagger Hilt"],
+    techStack: ["Android", "Kotlin", "XML", "MVVM", "Retrofit", "Hilt", "Socket.IO"],
     image: "buzztalk_icon.png",
-    links: { github: "https://github.com/jemish-169/BuzzTalk/" }
+    links: { github: "https://github.com/jemish-169/BuzzTalk" }
   },
   {
     title: "ChatAI – Android client for Gemini",
     description: [
-      "A secure webview based chat-bot to interact with Gemini AI by Google.",
-      "FAQ and user guide to onboard user and guide for use of chatBot."
+      "Use Google’s AI chatbot, originally known as Bard, in an Android WebView.",
+      "Includes onboarding and an in-app FAQ."
     ],
     techStack: ["Android", "Kotlin", "XML", "WebView"],
     image: "/placeholder.svg",
@@ -180,9 +180,9 @@ export const minorProjects: Project[] = [
     title: "Brighter – Photo filters and editing",
     description: [
       "Built a photo editor with filters, frames, and brightness controls.",
-      "Used Lottie for animations and saved edited photos locally."
+      "Save edited photos directly to the device."
     ],
-    techStack: ["Android", "Kotlin", "XML", "JSON Animation", "DS photo SDK"],
+    techStack: ["Android", "Kotlin", "XML", "Lottie", "DS Photo Editor SDK"],
     image: "brighter_icon.png",
     links: { github: "https://github.com/jemish-169/Brighter" }
   }

@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from 'react';
 import { Menu, X, Github, Linkedin, Twitter, Mail } from 'lucide-react';
+import { profileData } from '@/data/profileData';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -31,11 +32,12 @@ const Navbar = () => {
     { name: 'Contact', href: '#contact' }
   ];
 
+  const { contactInfo } = profileData;
   const socialLinks = [
-    { name: 'GitHub', href: 'https://github.com/jemish-169', icon: <Github className="h-5 w-5" /> },
-    { name: 'LinkedIn', href: 'https://www.linkedin.com/in/jemish-khunt/', icon: <Linkedin className="h-5 w-5" /> },
-    { name: 'Twitter', href: 'https://x.com/jemish_app', icon: <Twitter className="h-5 w-5" /> },
-    { name: 'Email', href: 'mailto:jemishkhunt169@gmail.com', icon: <Mail className="h-5 w-5" /> }
+    { name: 'GitHub', href: contactInfo.github, icon: <Github className="h-5 w-5" /> },
+    { name: 'LinkedIn', href: contactInfo.linkedin, icon: <Linkedin className="h-5 w-5" /> },
+    { name: 'Twitter', href: contactInfo.twitter, icon: <Twitter className="h-5 w-5" /> },
+    { name: 'Email', href: `mailto:${contactInfo.email}`, icon: <Mail className="h-5 w-5" /> }
   ];
 
   return (
