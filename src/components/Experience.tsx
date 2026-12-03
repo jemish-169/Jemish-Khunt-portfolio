@@ -116,7 +116,7 @@ const Experience = () => {
                 </div>
                 
                 <div>
-                  <h4 className="font-semibold mb-2">Selected work</h4>
+                  <h4 className="font-semibold mb-2">Key Contributions</h4>
                   <ul className="list-disc pl-5 space-y-1">
                     {exp.responsibilities.map((resp, idx) => (
                       <li key={idx} className="text-gray-700 text-sm">{resp}</li>
