@@ -14,60 +14,58 @@ const Experience = () => {
     {
       title: "Software Engineer I",
       company: "Genuin LLP",
-      period: "April 2026–Present",
+      period: "Apr 2026 – Present",
       skills: ["Android SDK Development", "Kotlin", "Jetpack Compose", "ExoPlayer", "Coroutines", "Kotlin Flow", "MVI"],
       responsibilities: [
-        "Developed video playback for the Genuin Android SDK. Coordinated which feed could play based on its visibility and reused ExoPlayer instances so users could move between feeds without hearing two videos at once.",
-        "Improved the transition from a feed card to fullscreen and back. Preserved the playback position across both views and kept the last video frame visible while the destination player initialized.",
-        "Built Community, Group, and Profile experiences in Jetpack Compose. Implemented member search and invitations, join requests, and admin moderation, with shared components for flows such as inviting members and reporting users.",
-        "Built the image-cropping flow for community avatars and banners. Decoded large photos at a smaller size to limit memory use and ran cropping and file writes in the background to keep the interface responsive."
+        "Designed player management for the Android video SDK, using player reuse, preloading, caching, and centralized playback control across feeds.",
+        "Built sectioned and reels-style feeds. Cut carousel-to-fullscreen transitions from ~400 ms to ~220 ms by keeping the same player active.",
+        "Built server-driven Compose layouts and playback settings that clients could configure without an SDK release.",
+        "Built a custom seek bar that uses a single sprite sheet to preview the video at the selected timestamp."
       ]
     },
     {
       title: "Software Engineer L2",
-      company: "Crest Infosystems PVT. LTD",
-      period: "June-2024 to Apr-2026",
-      skills: ["Android Development", "Kotlin", "Java", "XML", "Compose Multiplatform", "Room database", "WorkManager", "SOAP", "Retrofit", "GraphQL", "Pagination", "POS systems", "Barcode scanner"],
+      company: "Crest Infosystems Pvt. Ltd.",
+      period: "Jun 2024 – Apr 2026",
+      skills: ["Android Development", "Kotlin", "Java", "XML", "Compose Multiplatform", "Room", "WorkManager", "SOAP", "Retrofit", "GraphQL", "Pagination", "POS Systems", "Barcode scanner"],
       responsibilities: [
-        "Built a cross-platform project management app using Compose Multiplatform, with a custom Canvas-based signature capture library for task authorization.",
-        "Implemented an offline-first mechanism to save and complete deliveries locally, used WorkManager to sync data automatically when the network is available.",
-        "Developed ROA & ADJ module, integrated Expinet gateway, and reduced app crashes by 60% using Crashlytics and optimizing code.",
-        "Implemented loyalty points feature in a food delivery app, enabling users to select from multiple programs for discounts, leveraging GraphQL for efficient data handling."
+        "Automated nightly Android builds across three repositories, saving QA and release teams 30 minutes a day.",
+        "Improved POS checkout, increasing transaction completion speed by 20%.",
+        "Built a cross-platform project management app with custom signature capture for task approvals.",
+        "Used Firebase Crashlytics to identify and fix crash sources, reducing app crashes by about 60%."
       ]
     },
     {
       title: "Software Engineer L1",
-      company: "Crest Infosystems PVT. LTD",
-      period: "Dec-2023 to June-2024",
-      skills: ["Android Development", "Kotlin", "XML", "Jetpack compose", "MVVM", "Clean architecture", "Advanced design patterns", "Dagger & Hilt", "Room database"],
+      company: "Crest Infosystems Pvt. Ltd.",
+      period: "Dec 2023 – Jun 2024",
+      skills: ["Android Development", "Kotlin", "XML", "Jetpack Compose", "MVVM", "Clean Architecture", "Advanced design patterns", "Dagger & Hilt", "Room"],
       responsibilities: [
-        "Enhanced a warehouse management apps by implementing barcode scan-enabled pagination and search functionalities, improved operational efficiency.",
-        "Mastered advanced Android technologies including Jetpack Compose, Coroutines, architectural patterns and Dagger-Hilt.",
-        "Worked with Work manager, Alarm scheduler, Push notifications and storage APIs in Android."
+        "Added barcode-based search and pagination to a warehouse management app.",
+        "Built Android features with Jetpack Compose and coroutines.",
+        "Used WorkManager, AlarmManager, push notifications, and Android storage APIs."
       ]
     },
     {
       title: "Web Development Intern",
       company: "Tatvasoft",
-      period: "May-2023 to Jun-2023",
-      skills: ["Web Development", "React.JS", "HTML5", "CSS3", "REST APIs"],
+      period: "May 2023 – Jun 2023",
+      skills: ["Web Development", "React", "HTML5", "CSS3", "REST APIs"],
       responsibilities: [
-        "Developed an e-commerce bookstore website that features registration, login, book-list, global book search, and book-cart functionalities using ReactJS.",
-        "Used Axios to communicate with the Backend APIs.",
-        "Applied React Hooks such as useEffect, useState, useContext, and React libraries: Material UI, toastify, formik for creating the frontend."
+        "Built a React bookstore with account registration, catalog search, and a shopping cart.",
+        "Connected the frontend to REST APIs with Axios.",
+        "Built forms and interfaces with React Hooks, Material UI, and Formik."
       ]
     },
     {
       title: "Android Development Intern",
       company: "Infinity Brains",
-      period: "May-2022 to Aug-2022",
+      period: "May 2022 – Aug 2022",
       skills: ["Android Development", "Kotlin", "XML", "Model-view-viewmodel (MVVM)", "Retrofit", "REST APIs"],
       responsibilities: [
-        "Worked on the Dashboard, Navbar and different Sections of the application like Monitoring team Section and Profile editing Section of the App.",
-        "Built feature for Uploading Excel-sheet of Work details, It saves estimated 6 Minutes of manual form filling.",
-        "Worked with the team on the design, development and Integration of API.",
-        "Improved user experience by optimizing existing code and fixing navigation and on-boarding bugs.",
-        "Worked on Data Verification, API Integration, Designing and Creating New Components Using Retrofit, XML and MVVM."
+        "Updated dashboard, navigation, and profile screens in a team management app.",
+        "Added spreadsheet uploads for bulk work entries, saving about six minutes per use.",
+        "Cached Indian city names locally, cutting loading time by about two seconds."
       ]
     }
   ];
@@ -118,7 +116,7 @@ const Experience = () => {
                 </div>
                 
                 <div>
-                  <h4 className="font-semibold mb-2">Key Responsibilities:</h4>
+                  <h4 className="font-semibold mb-2">Key Contributions</h4>
                   <ul className="list-disc pl-5 space-y-1">
                     {exp.responsibilities.map((resp, idx) => (
                       <li key={idx} className="text-gray-700 text-sm">{resp}</li>
