@@ -1,16 +1,10 @@
 
 import { ExternalLink, Github } from 'lucide-react';
-import { useState } from 'react';
 import { Dialog, DialogContent, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import ProjectTechBadges from '@/components/ProjectTechBadges';
-import { Button } from '@/components/ui/button';
 import { featuredProjects } from '@/data/projectsData';
 
 const Projects = () => {
-  const [showAll, setShowAll] = useState(false);
-  
-  const visibleProjects = showAll ? featuredProjects : featuredProjects.slice(0, 5);
-
   return (
     <section id="projects" className="py-20 bg-gray-50">
       <div className="section-padding">
@@ -20,7 +14,7 @@ const Projects = () => {
         <div className="w-24 h-1 bg-android-green mx-auto mb-10 rounded-full"></div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {visibleProjects.map((project) => (
+          {featuredProjects.map((project) => (
             <Dialog key={project.title}>
               <div
                 className="animate-on-scroll project-card bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-lg hover:border-android-green hover:-translate-y-1 transition-all duration-300"
@@ -124,19 +118,6 @@ const Projects = () => {
             </Dialog>
           ))}
         </div>
-        
-        {featuredProjects.length > 5 && (
-          <div className="flex justify-center mt-10">
-            <Button
-              onClick={() => setShowAll(!showAll)}
-              variant="outline"
-              className="border-android-green text-android-green hover:bg-android-green/5"
-            >
-              {showAll ? "Show Less" : `View All (${featuredProjects.length})`}
-            </Button>
-          </div>
-        )}
-        
       </div>
     </section>
   );
