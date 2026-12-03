@@ -15,7 +15,7 @@ const Education = () => {
       institution: "A. D. Patel Institute of Technology, New Vallabh Vidyanagar",
       degree: "Bachelor of Engineering - Computer Engineering",
       period: "Jul 2020 - May 2024",
-      grade: "8.83 / 10 CGPA",
+      grade: "8.33 / 10 CGPA",
       courses: [
         "Data Structures and Algorithms",
         "Operating Systems",

@@ -64,7 +64,7 @@ export default {
 					ring: 'hsl(var(--sidebar-ring))'
 				},
 				android: {
-					green: "#117348",
+					green: "#3DDC84",
 					dark: "#073042",
 					light: "#F2F7F9",
 					gray: "#EBEBEB"
