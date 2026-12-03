@@ -17,10 +17,10 @@ const Experience = () => {
       period: "Apr 2026 – Present",
       skills: ["Android SDK Development", "Kotlin", "Jetpack Compose", "ExoPlayer", "Coroutines", "Kotlin Flow", "MVI"],
       responsibilities: [
-        "Developed video playback for the Genuin Android SDK. Coordinated which feed could play based on its visibility and reused ExoPlayer instances so users could move between feeds without hearing two videos at once.",
-        "Improved the transition from a feed card to fullscreen and back. Preserved the playback position across both views and kept the last video frame visible while the destination player initialized.",
-        "Built Community, Group, and Profile experiences in Jetpack Compose. Implemented member search and invitations, join requests, and admin moderation, with shared components for flows such as inviting members and reporting users.",
-        "Built the image-cropping flow for community avatars and banners. Decoded large photos at a smaller size to limit memory use and ran cropping and file writes in the background to keep the interface responsive."
+        "Designed player management for the Android video SDK, using player reuse, preloading, caching, and centralized playback control across feeds.",
+        "Built sectioned and reels-style feeds. Cut carousel-to-fullscreen transitions from ~400 ms to ~220 ms by keeping the same player active.",
+        "Built server-driven Compose layouts and playback settings that clients could configure without an SDK release.",
+        "Built a custom seek bar that uses a single sprite sheet to preview the video at the selected timestamp."
       ]
     },
     {
