@@ -39,7 +39,7 @@ export const featuredProjects: Project[] = [
       "Fetched public price data with Python, stored it in Supabase, and cached it locally with Room."
     ],
     techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Room", "Koin", "Notification", "Navigation 3", "Offline-first", "Material UI"],
-    image: "/placeholder.svg",
+    image: "/agri-price-icon.png",
     links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.agriprice", github: "https://github.com/jemish-169/Agri-Price" }
   },
   {
