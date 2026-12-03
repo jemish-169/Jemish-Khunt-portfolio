@@ -66,7 +66,7 @@ const Projects = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-gray-700 hover:text-android-green transition-colors"
-                          aria-label={project.links.demo ? "View web app" : "Google Play"}
+                          aria-label={project.links.demo ? "View web app" : (project.links.playstoreLabel ?? "Google Play")}
                           title={project.links.demo ? "View web app" : undefined}
                         >
                           <ExternalLink className="w-5 h-5" />
@@ -116,7 +116,7 @@ const Projects = () => {
                       className="flex items-center bg-android-green text-white px-4 py-2 rounded-lg hover:bg-android-green/90 transition-colors"
                     >
                       <ExternalLink className="w-5 h-5 mr-2" />
-                      {project.links.demo ? "View web app" : "View on Google Play"}
+                      {project.links.demo ? "View web app" : (project.links.playstoreLabel ?? "View on Google Play")}
                     </a>
                   )}
                 </div>

@@ -27,7 +27,7 @@ const Experience = () => {
       title: "Software Engineer L2",
       company: "Crest Infosystems Pvt. Ltd.",
       period: "Jun 2024 – Apr 2026",
-      skills: ["Android Development", "Kotlin", "Java", "XML", "Compose Multiplatform", "Room database", "WorkManager", "SOAP", "Retrofit", "GraphQL", "Pagination", "POS systems", "Barcode scanner"],
+      skills: ["Android Development", "Kotlin", "Java", "XML", "Compose Multiplatform", "Room", "WorkManager", "SOAP", "Retrofit", "GraphQL", "Pagination", "POS Systems", "Barcode scanner"],
       responsibilities: [
         "Automated nightly Android builds across three repositories, saving QA and release teams 30 minutes a day.",
         "Improved POS checkout, increasing transaction completion speed by 20%.",
@@ -39,7 +39,7 @@ const Experience = () => {
       title: "Software Engineer L1",
       company: "Crest Infosystems Pvt. Ltd.",
       period: "Dec 2023 – Jun 2024",
-      skills: ["Android Development", "Kotlin", "XML", "Jetpack Compose", "MVVM", "Clean architecture", "Advanced design patterns", "Dagger & Hilt", "Room database"],
+      skills: ["Android Development", "Kotlin", "XML", "Jetpack Compose", "MVVM", "Clean Architecture", "Advanced design patterns", "Dagger & Hilt", "Room"],
       responsibilities: [
         "Added barcode-based search and pagination to a warehouse management app.",
         "Built Android features with Jetpack Compose and coroutines.",

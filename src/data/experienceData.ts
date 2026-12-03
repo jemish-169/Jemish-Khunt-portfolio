@@ -10,9 +10,9 @@ export interface Experience {
 export const experiences: Experience[] = [
   {
     title: "Software Engineer L2",
-    company: "Crest Infosystems PVT. LTD",
-    duration: "June-2024 to present",
-    skills: ["Android Development", "Kotlin", "Java", "XML", "Compose Multiplatform", "Room database", "SOAP", "Retrofit", "GraphQL", "Pagination", "POS systems", "Barcode scanner"],
+    company: "Crest Infosystems Pvt. Ltd.",
+    duration: "June 2024 – present",
+    skills: ["Android Development", "Kotlin", "Java", "XML", "Compose Multiplatform", "Room", "SOAP", "Retrofit", "GraphQL", "Pagination", "POS Systems", "Barcode scanner"],
     responsibilities: [
       "Built a cross-platform project management app using Compose Multiplatform, with a custom Canvas-based signature capture library for task authorization.",
       "Implemented an offline-first mechanism to save and complete deliveries locally, used WorkManager to sync data automatically when the network is available.",
@@ -22,9 +22,9 @@ export const experiences: Experience[] = [
   },
   {
     title: "Software Engineer L1",
-    company: "Crest Infosystems PVT. LTD",
-    duration: "Dec-2023 to June-2024",
-    skills: ["Android Development", "Kotlin", "XML", "Jetpack compose", "MVVM", "MVP", "Clean architecture", "Advanced design patterns", "Dagger & Hilt", "Room database"],
+    company: "Crest Infosystems Pvt. Ltd.",
+    duration: "Dec 2023 – June 2024",
+    skills: ["Android Development", "Kotlin", "XML", "Jetpack Compose", "MVVM", "MVP", "Clean Architecture", "Advanced design patterns", "Dagger & Hilt", "Room"],
     responsibilities: [
       "Enhanced a warehouse management apps by implementing barcode scan-enabled pagination and search functionalities, improved operational efficiency.",
       "Mastered advanced Android technologies including Jetpack Compose, Coroutines, architectural patterns and Dagger-Hilt.",
@@ -34,8 +34,8 @@ export const experiences: Experience[] = [
   {
     title: "Web Development Intern",
     company: "Tatvasoft",
-    duration: "May-2023 to Jun-2023",
-    skills: ["Web Development", "React.JS", "HTML5", "CSS3", "REST APIs"],
+    duration: "May 2023 – Jun 2023",
+    skills: ["Web Development", "React", "HTML5", "CSS3", "REST APIs"],
     responsibilities: [
       "Developed an e-commerce bookstore website that features registration, login, book-list, global book search, and book-cart functionalities using ReactJS.",
       "Used Axios to communicate with the Backend APIs.",
@@ -45,7 +45,7 @@ export const experiences: Experience[] = [
   {
     title: "Android Development Intern",
     company: "Infinity Brains",
-    duration: "May-2022 to Aug-2022",
+    duration: "May 2022 – Aug 2022",
     skills: ["Android Development", "Kotlin", "XML", "Model-view-viewmodel (MVVM)", "Retrofit", "REST APIs"],
     responsibilities: [
       "Leveraged team-work management Android app by updating dashboard, navbar, team monitoring and edit profile section.",

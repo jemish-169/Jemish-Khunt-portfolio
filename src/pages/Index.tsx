@@ -15,8 +15,6 @@ const Index = () => {
   const animationObserver = useAnimateOnScroll();
   
   useEffect(() => {
-    document.title = "Jemish Khunt - Android Developer";
-    
     // Initialize animation observer
     const elements = document.querySelectorAll('.animate-on-scroll, .slide-animate');
     elements.forEach(el => {

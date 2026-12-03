@@ -8,6 +8,7 @@ export interface Project {
     demo?: string; 
     github?: string; 
     playstore?: string;
+    playstoreLabel?: string;
   };
 }
 
@@ -60,7 +61,7 @@ export const featuredProjects: Project[] = [
     ],
     techStack: ["Android", "Kotlin", "Jetpack Compose", "Coroutines", "MVVM", "ML Kit", "Material UI", "File Management"],
     image: "pro-scanner_icon.png",
-    links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.scanner", github: "https://github.com/jemish-169/PDF-Scanner" }
+    links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.scanner", playstoreLabel: "View EliteScan on Google Play", github: "https://github.com/jemish-169/PDF-Scanner" }
   },
   {
     title: "2048 – Number puzzle",

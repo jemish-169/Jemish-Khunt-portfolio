@@ -5,7 +5,7 @@ const About = () => {
   const skills = [
     { 
       category: 'Mobile Development', 
-      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'Compose Multiplatform', 'On-device ML (ONNX Runtime)', 'MVVM & MVI', 'Data & View binding', 'Clean Architecture', 'Offline-first development', 'Material Design']
+      items: ['Android', 'Android SDK Development', 'Kotlin', 'Jetpack Compose', 'ExoPlayer', 'Java', 'XML', 'Coroutines', 'Kotlin Flow', 'Compose Multiplatform', 'On-device ML (ONNX Runtime)', 'MVVM & MVI', 'Data Binding & View Binding', 'Clean Architecture', 'Offline-first development', 'Material Design']
     },
     { 
       category: 'Backend & Data Systems', 
@@ -17,7 +17,7 @@ const About = () => {
     },
     { 
       category: 'Other', 
-      items: ['C/C++', 'Data Structures & Algorithms', 'System Design', 'Go (learning)', 'AWS', 'MS Power Platform'] 
+      items: ['C/C++', 'Data Structures & Algorithms', 'System Design', 'Go (Learning)', 'AWS', 'Microsoft Power Platform']
     },
   ];
 
