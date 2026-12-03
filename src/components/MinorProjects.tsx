@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { ExternalLink, Github, ArrowRight } from 'lucide-react';
 import { Dialog, DialogContent, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
+import ProjectTechBadges from '@/components/ProjectTechBadges';
 import { Button } from '@/components/ui/button';
 import { minorProjects } from '@/data/projectsData';
 
@@ -56,21 +57,7 @@ const MinorProjects = () => {
                     </div>
                   </div>
                   
-                  <div className="flex items-center gap-2 overflow-hidden my-3">
-                    {project.techStack.slice(0, 3).map((tech, idx) => (
-                      <span
-                        key={idx}
-                        className="bg-android-green/10 text-android-dark px-2 py-1 rounded-full text-xs whitespace-nowrap"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                    {project.techStack.length > 3 && (
-                      <span className="bg-gray-100 text-gray-700 px-2 py-1 rounded-full text-xs whitespace-nowrap">
-                        +{project.techStack.length - 3}
-                      </span>
-                    )}
-                  </div>
+                  <ProjectTechBadges techStack={project.techStack} className="my-3" compact />
                   
                   <p className="text-gray-600 text-sm mb-4 truncate">
                     {project.description[0]}
@@ -87,7 +74,7 @@ const MinorProjects = () => {
                   </DialogTrigger>
                 </div>
               </div>
-              <DialogContent className="w-[calc(100%_-_2rem)] max-w-2xl max-h-[90dvh] overflow-y-auto rounded-lg" aria-describedby={undefined}>
+              <DialogContent overlayClassName="bg-black/50" className="w-[calc(100%_-_2rem)] max-w-2xl max-h-[90dvh] overflow-y-auto rounded-lg" aria-describedby={undefined}>
                 <DialogTitle className="pr-8 text-2xl font-bold leading-tight text-android-dark">{project.title}</DialogTitle>
                 <div className="mb-5 flex flex-wrap gap-2">
                   {project.techStack.map((tech, idx) => (

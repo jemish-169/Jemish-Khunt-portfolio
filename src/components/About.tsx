@@ -52,12 +52,12 @@ const About = () => {
     },
     {
       name: "LeetCode",
-      url: "https://leetcode.com/jemish_169/",
+      url: "https://leetcode.com/u/jemish_169/",
       icon: "/icons/leetcode.svg"
     },
     {
       name: "GeeksForGeeks",
-      url: "https://geeksforgeeks.org/user/jemish_169/",
+      url: "https://www.geeksforgeeks.org/profile/jemish_169",
       icon: "/icons/geeksforgeeks.svg"
     },
     {

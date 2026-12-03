@@ -60,7 +60,7 @@ export const featuredProjects: Project[] = [
     ],
     techStack: ["Android", "Kotlin", "Jetpack Compose", "Coroutines", "MVVM", "ML Kit", "Material UI", "File Management"],
     image: "pro-scanner_icon.png",
-    links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.scanner", github: "https://github.com/jemish-169/Pro-Scanner" }
+    links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.scanner", github: "https://github.com/jemish-169/PDF-Scanner" }
   },
   {
     title: "2048: Merge Number Puzzle",
@@ -143,7 +143,7 @@ export const minorProjects: Project[] = [
     ],
     techStack: ["Power Platform", "SharePoint", "Canvas app", "Power Automate", "Connectors"],
     image: "helpdesk_icon.png",
-    links: { github: "https://www.github.com/jemish-169/HelpDesk/" }
+    links: { github: "https://github.com/jemish-169/HelpDesk" }
   },
   {
     title: "Mausam: Weather and Forecast App",

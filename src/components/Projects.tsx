@@ -2,6 +2,7 @@
 import { ExternalLink, Github } from 'lucide-react';
 import { useState } from 'react';
 import { Dialog, DialogContent, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
+import ProjectTechBadges from '@/components/ProjectTechBadges';
 import { Button } from '@/components/ui/button';
 import { featuredProjects } from '@/data/projectsData';
 
@@ -36,21 +37,7 @@ const Projects = () => {
                   <h3 className="min-w-0 h-14 line-clamp-2 text-xl leading-7 font-bold mb-2 text-android-dark">{project.title}</h3>
                   <p className="text-gray-600 mb-3 truncate">{project.description[0]}</p>
                   
-                  <div className="flex items-center gap-2 overflow-hidden mb-4">
-                    {project.techStack.slice(0, 3).map((tech, idx) => (
-                      <span
-                        key={idx}
-                        className="bg-android-green/10 text-android-dark px-3 py-1 rounded-full text-xs whitespace-nowrap"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                    {project.techStack.length > 3 && (
-                      <span className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-xs whitespace-nowrap">
-                        +{project.techStack.length - 3}
-                      </span>
-                    )}
-                  </div>
+                  <ProjectTechBadges techStack={project.techStack} className="mb-4" />
                   
                   <div className="flex justify-between items-center">
                     <DialogTrigger asChild>
@@ -89,7 +76,7 @@ const Projects = () => {
                   </div>
                 </div>
               </div>
-              <DialogContent className="w-[calc(100%_-_2rem)] max-w-2xl max-h-[90dvh] overflow-y-auto rounded-lg" aria-describedby={undefined}>
+              <DialogContent overlayClassName="bg-black/50" className="w-[calc(100%_-_2rem)] max-w-2xl max-h-[90dvh] overflow-y-auto rounded-lg" aria-describedby={undefined}>
                 <DialogTitle className="pr-8 text-2xl font-bold leading-tight text-android-dark">{project.title}</DialogTitle>
                 <div className="mb-5 flex flex-wrap gap-2">
                   {project.techStack.map((tech, idx) => (
