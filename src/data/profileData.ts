@@ -2,8 +2,8 @@
 export const profileData = {
   name: "Jemish Khunt",
   title: "Software Engineer · Android & Kotlin Multiplatform",
-  shortBio: "I build Android apps and SDKs with Kotlin and Jetpack Compose. My recent work includes video playback, offline workflows, and on-device image processing.",
-  currentFocus: "Android playback, offline data sync, and cross-platform development.",
+  shortBio: "I build software with a focus on Android and enjoy learning by turning ideas into working apps.",
+  currentFocus: "Android development, problem-solving, and hands-on projects.",
   contactInfo: {
     email: "jemishkhunt169@gmail.com",
     linkedin: "https://www.linkedin.com/in/jemish-khunt/",

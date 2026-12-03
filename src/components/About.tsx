@@ -30,12 +30,12 @@ const About = () => {
     {
       icon: <Code className="w-10 h-10 text-android-green" />,
       title: 'DSA Practice',
-      description: 'Continuously improving problem-solving skills through daily practice of data structures and algorithms.'
+      description: 'Practicing data structures and algorithms to get better at breaking down problems.'
     },
     {
       icon: <Database className="w-10 h-10 text-android-green" />,
       title: 'Backend Exploration',
-      description: 'Expanding my skill set by exploring backend development with Go and API development.'
+      description: 'Learning how to design and build the APIs that mobile apps use.'
     },
     {
       icon: <Rocket className="w-10 h-10 text-android-green" />,
@@ -82,10 +82,10 @@ const About = () => {
           <div className="w-24 h-1 bg-android-green mx-auto mb-10 rounded-full"></div>
           
           <div className="animate-on-scroll mb-12 text-gray-700">
-            <p className="text-lg">I work on Android SDK features, including video playback and community tools. My independent projects explore shared Android and iOS interfaces and on-device machine learning.</p>
+            <p className="text-lg">I started building Android apps in my second year of computer engineering. Working on my own projects taught me to break down problems, try different approaches, and learn from what didn&rsquo;t work. I still enjoy taking an idea from the first prototype to an app people can use.</p>
           </div>
           
-          <h3 className="text-2xl font-bold mb-8 text-center">What I'm Doing Right Now</h3>
+          <h3 className="text-2xl font-bold mb-8 text-center">What I Work On</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
             {WhatIDo.map((item, index) => (
               <div 
