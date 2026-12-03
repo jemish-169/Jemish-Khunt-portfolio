@@ -14,9 +14,9 @@ export const experiences: Experience[] = [
     period: "Apr 2026 – Present",
     skills: ["Android SDK Development", "Kotlin", "Jetpack Compose", "ExoPlayer", "Coroutines", "Kotlin Flow", "MVI"],
     responsibilities: [
-      "Built sectioned and reels-style feeds for an Android video SDK. Centralized playback control, reused players, and preloaded and cached video.",
-      "Kept playback continuous between the feed and fullscreen, cutting the carousel-to-fullscreen transition from ~400 ms to ~220 ms.",
-      "Built server-driven layouts and configurable playback, plus sprite-sheet previews for video seeking.",
+      "Designed player management for the Android video SDK, using player reuse, preloading, caching, and centralized playback control across sectioned and reels-style feeds.",
+      "Cut carousel-to-fullscreen transitions from ~400 ms to ~220 ms by keeping the same player active and playback continuous.",
+      "Built server-driven Compose layouts and playback settings that clients could configure without an SDK release. Added sprite-sheet previews for video seeking.",
       "Built Community, Group, and Profile features for invites, join requests, and moderation, and optimized avatar and banner cropping."
     ]
   },
@@ -30,8 +30,8 @@ export const experiences: Experience[] = [
     ],
     responsibilities: [
       "Automated nightly Android builds for three product flavors across three repositories, saving QA and release teams 30 minutes a day.",
-      "Cut POS checkout time by 20% with fewer steps, parallel payment API calls, and local recovery. Loaded UI fragments dynamically for different devices.",
-      "Built a cross-platform project management app with a signature pad that smooths strokes and handles gestures. Worked on a multiplatform POS with barcode scanning and sales reports.",
+      "Improved POS checkout, reducing transaction completion time by 20% with parallel payment API calls and local recovery. Loaded UI fragments dynamically for different devices.",
+      "Built a cross-platform project management app with custom signature capture, path smoothing, and gesture handling for task approvals. Worked on a multiplatform POS with barcode scanning and sales reports.",
       "Built offline delivery with automatic sync, added ROA and ADJ modules, integrated Expinet payments, and added GraphQL-backed loyalty programs.",
       "Used Firebase Crashlytics to identify and fix crash sources, reducing app crashes by about 60%."
     ]
@@ -46,7 +46,7 @@ export const experiences: Experience[] = [
     ],
     responsibilities: [
       "Added barcode-based search and pagination to a warehouse management app.",
-      "Built Android features for background work, alarms, push notifications, and local storage."
+      "Built Android features with Jetpack Compose and coroutines, and used WorkManager, AlarmManager, push notifications, and Android storage APIs."
     ]
   },
   {
@@ -55,8 +55,8 @@ export const experiences: Experience[] = [
     period: "May 2023 – Jun 2023",
     skills: ["Web Development", "React", "HTML5", "CSS3", "REST APIs", "Axios", "Material UI", "Formik", "React-Toastify"],
     responsibilities: [
-      "Built a bookstore storefront with registration, sign-in, catalog search, and a shopping cart.",
-      "Connected it to REST APIs and used React Hooks to manage forms and UI state."
+      "Built a React bookstore with account registration, catalog search, and a shopping cart.",
+      "Connected the frontend to REST APIs with Axios and built forms with React Hooks, Material UI, and Formik."
     ],
     project: { name: "BookKart", url: "https://github.com/jemish-169/BookKart" }
   },
@@ -67,7 +67,7 @@ export const experiences: Experience[] = [
     skills: ["Android Development", "Kotlin", "XML", "MVVM", "Retrofit", "SQLite", "REST APIs"],
     responsibilities: [
       "Updated dashboard, navigation, and profile screens in a team management app.",
-      "Added Excel uploads for bulk work entries, saving about six minutes per use.",
+      "Added spreadsheet uploads for bulk work entries, saving about six minutes per use.",
       "Cached Indian city names locally, cutting loading time by about two seconds."
     ]
   }

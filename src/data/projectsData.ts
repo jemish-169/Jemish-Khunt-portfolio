@@ -16,8 +16,8 @@ export const featuredProjects: Project[] = [
   {
     title: "Polishly – Virtual nail polish try-on",
     description: [
-      "Preview nail polish shades on a hand photo while preserving its lighting and shine.",
-      "Compare, mix, and save shades in a shared Android and iOS app. Nail detection runs on the device."
+      "Preview nail polish shades on a photo with on-device nail detection.",
+      "Built a shared Compose UI for Android and iOS and used Supabase to deliver the model and shade catalog."
     ],
     techStack: ["Kotlin Multiplatform", "Compose Multiplatform", "On-device ML (ONNX Runtime)", "Supabase"],
     image: "polishly_icon.png",
@@ -36,8 +36,8 @@ export const featuredProjects: Project[] = [
   {
     title: "PDF Scanner – Document capture",
     description: [
-      "Scan documents with automatic edge detection and cropping.",
-      "Organize scans into categories and open them in the built-in PDF viewer."
+      "Built a document scanner with automatic detection and cropping using ML Kit.",
+      "Added document categories and PDF viewing."
     ],
     techStack: ["Android", "Kotlin", "Jetpack Compose", "Coroutines", "MVVM", "ML Kit", "Material Design", "File Management"],
     image: "pro-scanner_icon.png",
@@ -46,8 +46,8 @@ export const featuredProjects: Project[] = [
   {
     title: "Agri Price – Daily market yard prices",
     description: [
-      "Check daily crop prices and compare market trends across Gujarat.",
-      "Browse recent prices offline and get market update notifications."
+      "Built an Android app for daily crop prices and market trends in Gujarat.",
+      "Fetched public price data with Python, stored it in Supabase, and cached it locally with Room."
     ],
     techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Python", "Room", "Koin", "Notifications", "Navigation 3", "Offline-first", "Material Design"],
     image: "/agri-price-icon.png",
@@ -56,8 +56,8 @@ export const featuredProjects: Project[] = [
   {
     title: "Bhagavad Gita – Hindi and English verses",
     description: [
-      "Read and listen to verses with translations, commentary, and chapter summaries.",
-      "Save bookmarks, share verse cards, and revisit cached content offline."
+      "Built an Android app for reading, listening to, bookmarking, and sharing verses.",
+      "Used Room to cache verses for offline access."
     ],
     techStack: ["Android", "Kotlin", "Jetpack Compose", "MVVM", "Ktor", "Notifications", "Navigation 3", "Room", "MediaPlayer", "Supabase"],
     image: "gita_icon.png",
@@ -66,8 +66,8 @@ export const featuredProjects: Project[] = [
   {
     title: "2048 – Number puzzle",
     description: [
-      "Play 2048 offline with undo, a hammer to remove tiles, and selectable themes.",
-      "Resume a saved game where you left off."
+      "Built an offline 2048 game with undo, a tool to remove tiles, and selectable themes.",
+      "Saved progress locally with SharedPreferences."
     ],
     techStack: ["Android", "Kotlin", "XML", "MVP", "Navigation Component", "Material Design", "SharedPreferences"],
     image: "2048_icon.png",
@@ -109,8 +109,8 @@ export const minorProjects: Project[] = [
   {
     title: "Travenor – Travel booking prototype",
     description: [
-      "Explore a travel-booking prototype with onboarding and destination search.",
-      "Move between screens with animated transitions and dynamic themes."
+      "Built a travel-booking prototype.",
+      "Added onboarding, destination search, and animated navigation."
     ],
     techStack: ["Android", "Kotlin", "Jetpack Compose", "Coroutines", "Animations", "Material Design"],
     image: "/placeholder.svg",
@@ -129,7 +129,7 @@ export const minorProjects: Project[] = [
   {
     title: "Trello – Collaborative project boards",
     description: [
-      "Collaborate on shared project boards in real time.",
+      "Built a Trello-style app with real-time collaboration using Firebase.",
       "Added boards, lists, cards, and role-based permissions."
     ],
     techStack: ["Android", "Kotlin", "XML", "Firebase", "Cloud Firestore", "Modular Architecture", "Coroutines", "Material Design"],
@@ -149,8 +149,8 @@ export const minorProjects: Project[] = [
   {
     title: "Mausam – Local weather forecasts",
     description: [
-      "Look up current conditions, hourly forecasts, and astronomy data by location.",
-      "See animated visuals for local weather conditions."
+      "Built a weather app for current conditions, hourly forecasts, and astronomy data.",
+      "Integrated WeatherAPI with Retrofit."
     ],
     techStack: ["Android", "Kotlin", "XML", "Retrofit", "Lottie"],
     image: "/placeholder.svg",
@@ -159,8 +159,8 @@ export const minorProjects: Project[] = [
   {
     title: "BuzzTalk – Social feeds and chat",
     description: [
-      "Post to a social feed, comment, and tag other users.",
-      "Chat with other users in real time."
+      "Built a social app with posts, comments, and tagging.",
+      "Used Socket.IO for real-time chat and Retrofit for REST API calls."
     ],
     techStack: ["Android", "Kotlin", "XML", "MVVM", "Retrofit", "Hilt", "Socket.IO"],
     image: "buzztalk_icon.png",
@@ -169,8 +169,8 @@ export const minorProjects: Project[] = [
   {
     title: "ChatAI – Android client for Gemini",
     description: [
-      "Use Google’s AI chatbot, originally known as Bard, in an Android WebView.",
-      "Includes onboarding and an in-app FAQ."
+      "A secure webview based chat-bot to interact with Gemini AI by Google.",
+      "FAQ and user guide to onboard user and guide for use of chatBot."
     ],
     techStack: ["Android", "Kotlin", "XML", "WebView"],
     image: "/placeholder.svg",
@@ -180,7 +180,7 @@ export const minorProjects: Project[] = [
     title: "Brighter – Photo filters and editing",
     description: [
       "Built a photo editor with filters, frames, and brightness controls.",
-      "Save edited photos directly to the device."
+      "Used Lottie for animations and saved edited photos locally."
     ],
     techStack: ["Android", "Kotlin", "XML", "Lottie", "DS Photo Editor SDK"],
     image: "brighter_icon.png",
