@@ -34,26 +34,6 @@ export const featuredProjects: Project[] = [
     links: { demo: "https://elite-paper.vercel.app/", github: "https://github.com/jemish-169/Elite.paper" }
   },
   {
-    title: "Agri Price – Daily market yard prices",
-    description: [
-      "Built an Android app for daily crop prices and market trends in Gujarat.",
-      "Fetched public price data with Python, stored it in Supabase, and cached it locally with Room."
-    ],
-    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Room", "Koin", "Notification", "Navigation 3", "Offline-first", "Material UI"],
-    image: "/agri-price-icon.png",
-    links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.agriprice", github: "https://github.com/jemish-169/Agri-Price" }
-  },
-  {
-    title: "Stocky – Inventory and POS",
-    description: [
-      "Built an inventory and sales app with PDF invoices and analytics.",
-      "Used Supabase RPCs to handle concurrent transactions."
-    ],
-    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Coroutines", "Hilt", "MVVM", "Clean Architecture", "Animations", "Material UI"],
-    image: "stocky_icon.png",
-    links: { github: "https://github.com/jemish-169/Stocky-Inventory-Management-POS/" }
-  },
-  {
     title: "PDF Scanner – Document capture",
     description: [
       "Built a document scanner with automatic detection and cropping using ML Kit.",
@@ -64,14 +44,14 @@ export const featuredProjects: Project[] = [
     links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.scanner", playstoreLabel: "View EliteScan on Google Play", github: "https://github.com/jemish-169/PDF-Scanner" }
   },
   {
-    title: "2048 – Number puzzle",
+    title: "Agri Price – Daily market yard prices",
     description: [
-      "Built an offline 2048 game with undo, a tool to remove tiles, and selectable themes.",
-      "Saved progress locally with SharedPreferences."
+      "Built an Android app for daily crop prices and market trends in Gujarat.",
+      "Fetched public price data with Python, stored it in Supabase, and cached it locally with Room."
     ],
-    techStack: ["Android", "Kotlin", "XML", "MVP", "Navigation Library", "Material UI", "SharedPreferences"],
-    image: "2048_icon.png",
-    links: { playstore: "https://play.google.com/store/apps/details?id=com.app.slidesum", github: "https://github.com/jemish-169/2048" }
+    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Room", "Koin", "Notification", "Navigation 3", "Offline-first", "Material UI"],
+    image: "/agri-price-icon.png",
+    links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.agriprice", github: "https://github.com/jemish-169/Agri-Price" }
   },
   {
     title: "Bhagavad Gita – Hindi and English verses",
@@ -84,14 +64,14 @@ export const featuredProjects: Project[] = [
     links: { playstore: "https://play.google.com/store/apps/details?id=com.practice.gita", github: "https://github.com/jemish-169/Bhagavad-Gita" }
   },
   {
-    title: "Trello – Collaborative project boards",
+    title: "2048 – Number puzzle",
     description: [
-      "Built a Trello-style app with real-time collaboration using Firebase.",
-      "Added boards, lists, cards, and role-based permissions."
+      "Built an offline 2048 game with undo, a tool to remove tiles, and selectable themes.",
+      "Saved progress locally with SharedPreferences."
     ],
-    techStack: ["Android", "Kotlin", "XML", "Firebase", "Modular Architecture", "Coroutines", "Material Design"],
-    image: "trello_icon.png",
-    links: { github: "https://github.com/jemish-169/Trello-Project-Management-App" }
+    techStack: ["Android", "Kotlin", "XML", "MVP", "Navigation Library", "Material UI", "SharedPreferences"],
+    image: "2048_icon.png",
+    links: { playstore: "https://play.google.com/store/apps/details?id=com.app.slidesum", github: "https://github.com/jemish-169/2048" }
   }
 ];
 
@@ -117,6 +97,16 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Fitness91-App/" }
   },
   {
+    title: "Stocky – Inventory and POS",
+    description: [
+      "Built an inventory and sales app with PDF invoices and analytics.",
+      "Used Supabase RPCs to handle concurrent transactions."
+    ],
+    techStack: ["Android", "Kotlin", "Supabase", "Jetpack Compose", "Coroutines", "Hilt", "MVVM", "Clean Architecture", "Animations", "Material UI"],
+    image: "stocky_icon.png",
+    links: { github: "https://github.com/jemish-169/Stocky-Inventory-Management-POS/" }
+  },
+  {
     title: "Travenor – Travel booking prototype",
     description: [
       "Built a travel-booking interface with Jetpack Compose.",
@@ -135,6 +125,16 @@ export const minorProjects: Project[] = [
     techStack: ["Android", "Kotlin", "XML", "Firebase Realtime", "NavGraph", "Material UI"],
     image: "/placeholder.svg",
     links: { github: "https://github.com/jemish-169/cricketscore" }
+  },
+  {
+    title: "Trello – Collaborative project boards",
+    description: [
+      "Built a Trello-style app with real-time collaboration using Firebase.",
+      "Added boards, lists, cards, and role-based permissions."
+    ],
+    techStack: ["Android", "Kotlin", "XML", "Firebase", "Modular Architecture", "Coroutines", "Material Design"],
+    image: "trello_icon.png",
+    links: { github: "https://github.com/jemish-169/Trello-Project-Management-App" }
   },
   {
     title: "HelpDesk – Support ticketing",
