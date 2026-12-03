@@ -7,6 +7,7 @@ import Projects from "@/components/Projects";
 import MinorProjects from "@/components/MinorProjects";
 import Experience from "@/components/Experience";
 import Education from "@/components/Education";
+import CodingProfiles from "@/components/CodingProfiles";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import { useAnimateOnScroll } from "@/hooks/use-animation";
@@ -55,6 +56,7 @@ const Index = () => {
       <MinorProjects />
       <Experience />
       <Education />
+      <CodingProfiles />
       <Contact />
     </div>
   );
