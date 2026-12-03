@@ -1,30 +1,4 @@
-const codingProfiles = [
-  {
-    name: "Apps on Play Store",
-    url: "https://play.google.com/store/apps/dev?id=7687986750641760892",
-    icon: "/icons/googleplay.svg"
-  },
-  {
-    name: "LeetCode",
-    url: "https://leetcode.com/u/jemish_169/",
-    icon: "/icons/leetcode.svg"
-  },
-  {
-    name: "GeeksForGeeks",
-    url: "https://www.geeksforgeeks.org/profile/jemish_169",
-    icon: "/icons/geeksforgeeks.svg"
-  },
-  {
-    name: "CodeChef",
-    url: "https://www.codechef.com/users/jemish_1692",
-    icon: "/icons/codechef.svg"
-  },
-  {
-    name: "Codeforces",
-    url: "https://codeforces.com/profile/jemish_169",
-    icon: "/icons/codeforces.svg"
-  }
-];
+import { codingProfiles } from '@/data/profileData';
 
 const CodingProfiles = () => (
   <section id="coding-profiles" className="bg-white">

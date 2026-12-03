@@ -1,75 +1,9 @@
 
 import { Briefcase } from 'lucide-react';
 
-interface ExperienceItem {
-  title: string;
-  company: string;
-  period: string;
-  skills: string[];
-  responsibilities: string[];
-}
+import { experiences } from '@/data/experienceData';
 
 const Experience = () => {
-  const experiences: ExperienceItem[] = [
-    {
-      title: "Software Engineer I",
-      company: "Genuin LLP",
-      period: "Apr 2026 – Present",
-      skills: ["Android SDK Development", "Kotlin", "Jetpack Compose", "ExoPlayer", "Coroutines", "Kotlin Flow", "MVI"],
-      responsibilities: [
-        "Designed player management for the Android video SDK, using player reuse, preloading, caching, and centralized playback control across feeds.",
-        "Built sectioned and reels-style feeds. Cut carousel-to-fullscreen transitions from ~400 ms to ~220 ms by keeping the same player active.",
-        "Built server-driven Compose layouts and playback settings that clients could configure without an SDK release.",
-        "Built a custom seek bar that uses a single sprite sheet to preview the video at the selected timestamp."
-      ]
-    },
-    {
-      title: "Software Engineer L2",
-      company: "Crest Infosystems Pvt. Ltd.",
-      period: "Jun 2024 – Apr 2026",
-      skills: ["Android Development", "Kotlin", "Java", "XML", "Compose Multiplatform", "Room", "WorkManager", "SOAP", "Retrofit", "GraphQL", "Pagination", "POS Systems", "Barcode scanner"],
-      responsibilities: [
-        "Automated nightly Android builds across three repositories, saving QA and release teams 30 minutes a day.",
-        "Improved POS checkout, increasing transaction completion speed by 20%.",
-        "Built a cross-platform project management app with custom signature capture for task approvals.",
-        "Used Firebase Crashlytics to identify and fix crash sources, reducing app crashes by about 60%."
-      ]
-    },
-    {
-      title: "Software Engineer L1",
-      company: "Crest Infosystems Pvt. Ltd.",
-      period: "Dec 2023 – Jun 2024",
-      skills: ["Android Development", "Kotlin", "XML", "Jetpack Compose", "MVVM", "Clean Architecture", "Advanced design patterns", "Dagger & Hilt", "Room"],
-      responsibilities: [
-        "Added barcode-based search and pagination to a warehouse management app.",
-        "Built Android features with Jetpack Compose and coroutines.",
-        "Used WorkManager, AlarmManager, push notifications, and Android storage APIs."
-      ]
-    },
-    {
-      title: "Web Development Intern",
-      company: "Tatvasoft",
-      period: "May 2023 – Jun 2023",
-      skills: ["Web Development", "React", "HTML5", "CSS3", "REST APIs"],
-      responsibilities: [
-        "Built a React bookstore with account registration, catalog search, and a shopping cart.",
-        "Connected the frontend to REST APIs with Axios.",
-        "Built forms and interfaces with React Hooks, Material UI, and Formik."
-      ]
-    },
-    {
-      title: "Android Development Intern",
-      company: "Infinity Brains",
-      period: "May 2022 – Aug 2022",
-      skills: ["Android Development", "Kotlin", "XML", "Model-view-viewmodel (MVVM)", "Retrofit", "REST APIs"],
-      responsibilities: [
-        "Updated dashboard, navigation, and profile screens in a team management app.",
-        "Added spreadsheet uploads for bulk work entries, saving about six minutes per use.",
-        "Cached Indian city names locally, cutting loading time by about two seconds."
-      ]
-    }
-  ];
-
   return (
     <section id="experience" className="py-20 bg-white">
       <div className="section-padding">
@@ -121,6 +55,13 @@ const Experience = () => {
                     {exp.responsibilities.map((resp, idx) => (
                       <li key={idx} className="text-gray-700 text-sm">{resp}</li>
                     ))}
+                    {exp.project && (
+                      <li className="text-gray-700 text-sm">
+                        <a className="text-android-green underline" href={exp.project.url} target="_blank" rel="noopener noreferrer">
+                          View {exp.project.name} on GitHub
+                        </a>
+                      </li>
+                    )}
                   </ul>
                 </div>
               </div>

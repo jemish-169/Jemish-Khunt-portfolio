@@ -1,48 +1,9 @@
 
 import { GraduationCap, BookOpen } from 'lucide-react';
 
-interface EducationItem {
-  institution: string;
-  degree: string;
-  period: string;
-  grade: string;
-  courses: string[];
-}
+import { educationHistory } from '@/data/educationData';
 
 const Education = () => {
-  const educationHistory: EducationItem[] = [
-    {
-      institution: "A. D. Patel Institute of Technology, New Vallabh Vidyanagar",
-      degree: "Bachelor of Engineering - Computer Engineering",
-      period: "Jul 2020 – May 2024",
-      grade: "8.33 / 10 CGPA",
-      courses: [
-        "Data Structures and Algorithms",
-        "Operating Systems",
-        "Computer Networks",
-        "Object Oriented Programming",
-        "Artificial Intelligence and Machine Learning",
-        "Database Management Systems",
-        "Python and Introduction to Data Analytics",
-        "Android Development"
-      ]
-    },
-    {
-      institution: "Shree Vidhya Arambh School, Rajkot",
-      degree: "Higher Secondary School",
-      period: "Jul 2018 – May 2020",
-      grade: "88.35 percentile rank",
-      courses: ["Physics", "Chemistry", "Maths"]
-    },
-    {
-      institution: "Shree Vidhya Arambh School, Rajkot",
-      degree: "Secondary School",
-      period: "Jul 2016 – May 2018",
-      grade: "98.20 percentile rank",
-      courses: []
-    }
-  ];
-
   return (
     <section id="education" className="py-20 bg-gray-50">
       <div className="section-padding">
