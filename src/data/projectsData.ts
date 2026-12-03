@@ -13,7 +13,7 @@ export interface Project {
 
 export const featuredProjects: Project[] = [
   {
-    title: "Polishly: Nail Polish Try-On",
+    title: "Polishly – Virtual nail polish try-on",
     description: [
       "Preview nail polish shades on a photo with on-device nail detection.",
       "Built a shared Compose UI for Android and iOS and used Supabase to deliver the model and shade catalog."
@@ -23,7 +23,7 @@ export const featuredProjects: Project[] = [
     links: { playstore: "https://play.google.com/store/apps/details?id=ai.nailart.app", github: "https://github.com/jemish-169/Polishly" }
   },
   {
-    title: "Elite.Paper: Question Paper Builder",
+    title: "Elite.Paper – Exam paper builder",
     description: [
       "Built a guided exam editor for teachers with reusable templates and a searchable question bank.",
       "Added print-ready PDFs, shuffled versions, and answer keys."
@@ -33,7 +33,7 @@ export const featuredProjects: Project[] = [
     links: { demo: "https://elite-paper.vercel.app/", github: "https://github.com/jemish-169/Elite.paper" }
   },
   {
-    title: "Agri Price: Daily Crop Prices in Gujarat",
+    title: "Agri Price – Daily market yard prices",
     description: [
       "Built an Android app for daily crop prices and market trends in Gujarat.",
       "Fetched public price data with Python, stored it in Supabase, and cached it locally with Room."
@@ -43,7 +43,7 @@ export const featuredProjects: Project[] = [
     links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.agriprice", github: "https://github.com/jemish-169/Agri-Price" }
   },
   {
-    title: "Stocky: Inventory Management POS",
+    title: "Stocky – Inventory and POS",
     description: [
       "Built an inventory and sales app with PDF invoices and analytics.",
       "Used Supabase RPCs to handle concurrent transactions."
@@ -53,7 +53,7 @@ export const featuredProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Stocky-Inventory-Management-POS/" }
   },
   {
-    title: "PDF Scanner",
+    title: "PDF Scanner – Document capture",
     description: [
       "Built a document scanner with automatic detection and cropping using ML Kit.",
       "Added document categories and PDF viewing."
@@ -63,7 +63,7 @@ export const featuredProjects: Project[] = [
     links: { playstore: "https://play.google.com/store/apps/details?id=com.elite.scanner", github: "https://github.com/jemish-169/PDF-Scanner" }
   },
   {
-    title: "2048: Merge Number Puzzle",
+    title: "2048 – Number puzzle",
     description: [
       "Built an offline 2048 game with undo, a tool to remove tiles, and selectable themes.",
       "Saved progress locally with SharedPreferences."
@@ -73,7 +73,7 @@ export const featuredProjects: Project[] = [
     links: { playstore: "https://play.google.com/store/apps/details?id=com.app.slidesum", github: "https://github.com/jemish-169/2048" }
   },
   {
-    title: "Bhagavad Gita: Hindi & English",
+    title: "Bhagavad Gita – Hindi and English verses",
     description: [
       "Built an Android app for reading, listening to, bookmarking, and sharing verses.",
       "Used Jetpack Compose and Navigation 3 for the UI, Room for offline access, and Supabase for data."
@@ -83,7 +83,7 @@ export const featuredProjects: Project[] = [
     links: { playstore: "https://play.google.com/store/apps/details?id=com.practice.gita", github: "https://github.com/jemish-169/Bhagavad-Gita" }
   },
   {
-    title: "Trello: Project Management App",
+    title: "Trello – Collaborative project boards",
     description: [
       "Built a Trello-style app with real-time collaboration using Firebase.",
       "Added boards, lists, cards, and role-based permissions."
@@ -96,7 +96,7 @@ export const featuredProjects: Project[] = [
 
 export const minorProjects: Project[] = [
   {
-    title: "Android-Launcher: Android Starter Project Generator",
+    title: "Android-Launcher – App scaffolding",
     description: [
       "Built a web tool that generates downloadable Android starter projects from configurable templates.",
       "Used Python and Jinja2 to generate files, with a Netlify frontend and an AWS Lambda backend."
@@ -106,7 +106,7 @@ export const minorProjects: Project[] = [
     links: { demo: "https://android-launcher.netlify.app/", github: "https://github.com/jemish-169/Android-Launcher" }
   },
   {
-    title: "Fitness91: Fitness Tracking App",
+    title: "Fitness91 – Workout and meal tracker",
     description: [
       "Built an Android app for tracking workouts, facial exercises, and meal plans.",
       "Added progress dashboards and used Supabase for authentication and progress tracking."
@@ -116,7 +116,7 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Fitness91-App/" }
   },
   {
-    title: "Travenor: Destination Booking App",
+    title: "Travenor – Travel booking prototype",
     description: [
       "Built a travel-booking interface with Jetpack Compose.",
       "Added onboarding, destination search, and animated navigation."
@@ -126,7 +126,7 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Travenor-Destination-booking-app" }
   },
   {
-    title: "CricketScore: Live Cricket Score Tracker",
+    title: "CricketScore – Live cricket scoring",
     description: [
       "Built a live cricket score tracker with automatic run totals, strike changes, and bowler management.",
       "Used Firebase to share match state across devices."
@@ -136,7 +136,7 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/cricketscore" }
   },
   {
-    title: "HelpDesk: Ticketing Power App",
+    title: "HelpDesk – Support ticketing",
     description: [
       "Built a Power Apps tool for creating, assigning, and updating support tickets.",
       "Used SharePoint for storage and Power Automate for email notifications."
@@ -146,7 +146,7 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/HelpDesk" }
   },
   {
-    title: "Mausam: Weather and Forecast App",
+    title: "Mausam – Local weather forecasts",
     description: [
       "Built a weather app for current conditions, hourly forecasts, and astronomy data.",
       "Integrated WeatherAPI with Retrofit."
@@ -156,7 +156,7 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Mausam" }
   },
   {
-    title: "BuzzTalk: Professional Social App",
+    title: "BuzzTalk – Social feeds and chat",
     description: [
       "Built a social app with posts, comments, tagging, and real-time chat.",
       "Used Socket.IO for chat and Retrofit for REST API calls."
@@ -166,7 +166,7 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/BuzzTalk/" }
   },
   {
-    title: "ChatAI",
+    title: "ChatAI – Android client for Gemini",
     description: [
       "A secure webview based chat-bot to interact with Gemini AI by Google.",
       "FAQ and user guide to onboard user and guide for use of chatBot."
@@ -176,7 +176,7 @@ export const minorProjects: Project[] = [
     links: { github: "https://github.com/jemish-169/Chat-AI" }
   },
   {
-    title: "Brighter: Photo Editing App",
+    title: "Brighter – Photo filters and editing",
     description: [
       "Built a photo editor with filters, frames, and brightness controls.",
       "Used Lottie for animations and saved edited photos locally."
